@@ -14,6 +14,7 @@ export const routeSlugs = [
   "blog/private-offline-photo-journal-iphone",
   "blog/everyday-photo-journal-prompts",
   "blog/scrapbook-vs-photo-journal-vs-notes-app",
+  "blog/digital-scrapbook-vs-paper-scrapbook",
   "vs",
   "vs/apple-journal",
   "vs/day-one",

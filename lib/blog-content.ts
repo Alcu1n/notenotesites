@@ -6,6 +6,7 @@ export const blogSlugs = [
   "private-offline-photo-journal-iphone",
   "everyday-photo-journal-prompts",
   "scrapbook-vs-photo-journal-vs-notes-app",
+  "digital-scrapbook-vs-paper-scrapbook",
 ] as const;
 
 export type BlogSlug = (typeof blogSlugs)[number];
@@ -624,6 +625,196 @@ const posts: Record<Locale, Record<BlogSlug, BlogPost>> = {
         },
       ],
     },
+    "digital-scrapbook-vs-paper-scrapbook": {
+      slug: "digital-scrapbook-vs-paper-scrapbook",
+      title: "Digital vs Paper Scrapbooking: Which Fits You? | PinyPiny",
+      description:
+        "Compare digital and paper scrapbooking on cost, space, backups, touch, and finishing speed. Choose the format you will keep, or split the two jobs.",
+      category: "Format choice",
+      heading:
+        "Digital scrapbook or paper scrapbook: pick the format you will actually keep.",
+      intro:
+        "Paper scrapbooking wins on touch, focus, and a physical keepsake. A digital scrapbook wins on the photos already on your phone, fast fixes, search, and backups. Choose by the step where you usually stop, because the format that removes that step is the one you will keep.",
+      minutes: 7,
+      publishedAt: "2026-12-04",
+      updatedAt: "2026-12-04",
+      coverImage: "inspiration",
+      coverAlt:
+        "PinyPiny digital scrapbook collage page with photo cutouts, a framed picture, and short captions on a phone screen",
+      primaryScenario: "digital-scrapbook",
+      relatedGuides: ["iphone-digital-scrapbook", "photo-stickers"],
+      relatedBlogSlugs: [
+        "digital-scrapbook-layout-ideas",
+        "scrapbook-vs-photo-journal-vs-notes-app",
+      ],
+      calloutAfterSectionIndex: 1,
+      callout: {
+        eyebrow: "PAPER FEEL, NO SUPPLY BOX",
+        title: "Keep the paper feel, lose the prep work",
+        body: "PinyPiny gives photos, text, and stickers a paper-like page on iPhone and iPad, then returns finished notes to a card stack you can flip through. Free download with core editing, with optional Pro for extra papers, fonts, special photo frames, animation, and private iCloud sync.",
+        linkLabel: "Explore the digital scrapbook app",
+        targetSlug: "digital-scrapbook",
+      },
+      sections: [
+        {
+          id: "what-the-choice-changes",
+          title: "What actually changes between paper and digital scrapbooking?",
+          paragraphs: [
+            "Both formats hold the same material: a photo, a short story, and a small detail you want to remember. The difference is where the page lives and what it costs you to finish one. A paper scrapbook is a stack of printed photos, paper, adhesive, and an album you can hold. A digital scrapbook is a page built on a screen from layers of text, photos, and stickers, then saved as an image or kept in an app.",
+            "Digital scrapbooking also comes in more than one form. Desktop design software gives you print-resolution control. Handwriting apps on a tablet copy the feel of pen and paper. Phone-first apps such as [PinyPiny's digital scrapbook for iPhone and iPad](/digital-scrapbook) sit between them: you arrange photos, words, and on-device cutout stickers on a paper-like canvas, then revisit finished pages as a card stack. This guide compares paper with that phone-first kind of page, the version most people can start tonight without buying equipment.",
+            "If your goal is a chronological photo diary instead of a decorated page, start with the [photo journal workflow](/photo-journal) and come back here when you want to add paper or collage detail.",
+          ],
+        },
+        {
+          id: "cost-space-and-speed",
+          title: "How do cost, space, and finishing speed compare?",
+          paragraphs: [
+            "Paper costs more than the price of a sheet. Prints, adhesive, tools, and shelf space all arrive before the first page. Digital pages replace those supplies with an app, and the trade-off moves to screen time and backup habits. Exact prices depend on your printer, paper, and app, so the table below compares the ongoing effort rather than a total bill.",
+          ],
+          table: {
+            caption:
+              "Paper scrapbooking compared with phone-first digital scrapbooking in PinyPiny",
+            headers: [
+              "Decision factor",
+              "Paper scrapbook",
+              "Digital scrapbook (PinyPiny)",
+            ],
+            rows: [
+              [
+                "Photo supply",
+                "Print each photo before it can go on a page",
+                "Use photos already in your iPhone or iPad library",
+              ],
+              [
+                "Supplies",
+                "Paper, adhesive, trimmer, album, storage box",
+                "Free app download; optional Pro for extra papers, fonts, and special photo frames",
+              ],
+              [
+                "Workspace",
+                "A table you can leave set up, plus storage",
+                "Any seat, train, or bed with the device you carry",
+              ],
+              [
+                "Fixing mistakes",
+                "Re-print or cover the mistake",
+                "Move, resize, or delete elements before you finish",
+              ],
+              [
+                "Time to finish",
+                "Prep often takes longer than the page",
+                "A simple page can come together in minutes",
+              ],
+              [
+                "Finding an old page",
+                "Flip the album or check tabs",
+                "Search notes and browse the card stack",
+              ],
+              [
+                "Copies and backup",
+                "One physical copy; a phone photo of the page is your backup",
+                "Local note stays editable, Pro can sync through private iCloud, and image export saves a flat copy",
+              ],
+              [
+                "Sharing",
+                "Photograph the page or print more copies",
+                "Export a finished page as an image for messages or social posts",
+              ],
+              [
+                "Touch and ritual",
+                "Real paper, glue, and a screen-free hour",
+                "Paper-like pages on a screen, with no supply box",
+              ],
+            ],
+          },
+        },
+        {
+          id: "where-paper-wins",
+          title: "Where paper scrapbooking is the better choice",
+          paragraphs: [
+            "Paper wins when the making is the point, not just the result. These are the situations where you should stay with paper:",
+          ],
+          bullets: [
+            "You want an hour away from notifications and glass. Cutting, arranging, and gluing is a slower, quieter activity than dragging elements on a phone.",
+            "You are making a gift or a keepsake for someone else. A physical album can be wrapped, signed, and handed over in a way an exported image cannot.",
+            "You craft with children, friends, or a group. Shared supplies and a table full of paper are part of the social side.",
+            "You like comparing pages side by side in a fixed size. A paper album lets you flip through without lighting up a screen.",
+            "You want to keep the physical originals together. Tickets, postcards, receipts, and pressed flowers can go straight into the book instead of being photographed first.",
+          ],
+        },
+        {
+          id: "where-digital-wins",
+          title: "Where a digital scrapbook wins",
+          paragraphs: [
+            "Digital wins when the photos are already on your phone and the page has to fit into a normal evening. The advantages are practical rather than decorative:",
+          ],
+          bullets: [
+            "No print run. Every photo you want is already in your library, including the one you took an hour ago.",
+            "Nothing is permanent until you decide it is. Move, resize, rotate, or delete an element, and try three layouts for the same photo without wasting paper.",
+            "One layout can be reused. Build a page structure you like and finish next week's page in a few minutes.",
+            "Finished pages stay findable. Search notes, browse the card stack, or open a page on the iPad when you want more room.",
+            "Copy, sync, and share are built in. Notes live on the device, optional Pro sync keeps iPhone and iPad aligned through your private iCloud account, and export saves a page as an image.",
+            "It travels. No supply bag, no scissors, no glue, and no dedicated table.",
+          ],
+          image: "paper",
+          caption:
+            "A paper-like PinyPiny page with a date, a photo, and short text; some styling uses Pro.",
+        },
+        {
+          id: "ten-minute-decision",
+          title: "Which format should you choose if you have ten minutes?",
+          paragraphs: [
+            "Answer five questions in order. Stop at the first one that describes you; the goal is to pick a starting format tonight, not a format for life.",
+          ],
+          steps: [
+            "Look at the last 20 photos in your camera roll. If those are the moments you want to keep, start with a digital page tonight because the material is already in your hand.",
+            "Name the step that usually stops you. If it is printing, supply shopping, or clearing a table, choose digital. If it is screens, notifications, or typing on glass, choose paper.",
+            "Decide whether you want a record or an object. A record you revisit and search suits digital. An object you can hold, wrap, or hand to someone suits paper.",
+            "Test before you invest. Make a single digital card from one photo and one sentence, or one paper page from two printed photos. Whichever felt easier to finish is the one to repeat.",
+            "If both needs are real, split the jobs instead of forcing one format. Use digital for the weekly record and paper for slow, gift, or craft projects.",
+          ],
+        },
+        {
+          id: "hybrid-routine",
+          title: "A hybrid routine that finishes pages",
+          paragraphs: [
+            "A hybrid setup is not two full archives. It is one fast record plus one slow, tactile project, each doing the job it is good at. This routine keeps both small enough to finish:",
+          ],
+          steps: [
+            "Keep taking photos as usual. Once a week, open your camera roll and pick two or three that carry a story, not the best-looking shots.",
+            "Place them in one PinyPiny page and write one or two plain sentences. Follow the [iPhone digital scrapbook tutorial](/guides/iphone-digital-scrapbook) if you want the exact steps for placing photos and stickers.",
+            "Once a month, choose one finished digital page you love, export it as an image, and print it for a paper album or a card. Printing happens outside the app, with your own printer or a print service.",
+            "Keep paper for the projects where the handwork is the point: a birthday page, a trip mini-album, or a page made with someone else.",
+            "Do not rebuild every page in both formats. Let digital hold the everyday record and let paper hold the few tactile pieces.",
+          ],
+          image: "export",
+          caption:
+            "Exporting a finished PinyPiny page as an image: the flat copy can be shared or printed while the note stays editable in the app. Some styling uses Pro.",
+        },
+      ],
+      faq: [
+        {
+          question: "Is digital scrapbooking cheaper than paper scrapbooking?",
+          answer:
+            "It can be, mainly because it removes printing and supplies from every page. PinyPiny is free to download with core editing, and optional Pro adds extra papers, fonts, special photo frames, animation, and private iCloud sync. Regional Pro prices are shown in the app and on the App Store. Paper costs depend on your printer, paper, and tools, so compare your own habits instead of a single number.",
+        },
+        {
+          question: "Can I print a digital scrapbook page and put it in a paper album?",
+          answer:
+            "Yes. PinyPiny exports a finished page as an image to Apple Photos. You can print that image at home or through a print service and add it to a physical album. The app itself does not print books or bind albums.",
+        },
+        {
+          question: "Do I need an iPad or Apple Pencil to make a digital scrapbook?",
+          answer:
+            "No. PinyPiny works on iPhone and iPad without Apple Pencil or drawing tools. Pages are made by arranging text, photos, and photo stickers. If handwriting and painting are the main reason you want a digital journal, a tablet drawing app fits better than PinyPiny.",
+        },
+        {
+          question: "Will a digital scrapbook last as long as a paper one?",
+          answer:
+            "That depends on backups. Local notes live on your device, optional Pro sync keeps iPhone and iPad aligned through your private iCloud account, and image exports can be saved in Photos or printed. Neither sync nor export replaces a full device backup.",
+        },
+      ],
+    },
   },
   zh: {
     "digital-scrapbook-layout-ideas": {
@@ -1155,6 +1346,190 @@ const posts: Record<Locale, Record<BlogSlug, BlogPost>> = {
           question: "极简照片日记和丰富拼贴手帐能在同一个 App 里混着用吗？",
           answer:
             "可以。平时忙的时候只放一张照片和一句话，周末或旅行再加贴纸和短注，所有页面都会安静收在同一叠卡片里。",
+        },
+      ],
+    },
+    "digital-scrapbook-vs-paper-scrapbook": {
+      slug: "digital-scrapbook-vs-paper-scrapbook",
+      title: "电子手帐和纸质手帐怎么选？先看成本与留存｜拼拼笔记",
+      description:
+        "电子手帐和纸质手帐各有代价：一个省下打印、材料和收纳，一个胜在手感、专注与随手翻开。对比完成速度、留存方式和适用人群，找到你能坚持的记录方法。",
+      category: "格式选择",
+      heading: "电子手帐和纸质手帐，怎么选？按习惯来。",
+      intro:
+        "纸质手帐胜在触感、专注和看得见摸得着；电子手帐胜在照片不用打印、随时能改、可搜索、可备份。与其争论哪种更好，不如先找出你每次放弃记录的位置：能替你绕开那一步的格式，才是你能坚持的那一种。",
+      minutes: 7,
+      publishedAt: "2026-12-04",
+      updatedAt: "2026-12-04",
+      coverImage: "inspiration",
+      coverAlt:
+        "拼拼笔记电子手帐页面：照片抠图、边框照片和短句排在同一张仿纸页面上",
+      primaryScenario: "digital-scrapbook",
+      relatedGuides: ["iphone-digital-scrapbook", "photo-stickers"],
+      relatedBlogSlugs: [
+        "digital-scrapbook-layout-ideas",
+        "scrapbook-vs-photo-journal-vs-notes-app",
+      ],
+      calloutAfterSectionIndex: 1,
+      callout: {
+        eyebrow: "留住纸感，不必囤材料",
+        title: "想要纸的手感，也可以少一点准备",
+        body: "拼拼笔记把照片、文字和贴纸放在仿纸页面上，做完的笔记会回到卡片堆里，像翻一叠纸卡一样查看。免费下载包含基础编辑，更多纸张、字体、特殊照片边框、动画与私人 iCloud 同步属于可选 Pro。",
+        linkLabel: "了解电子手帐 App",
+        targetSlug: "digital-scrapbook",
+      },
+      sections: [
+        {
+          id: "what-the-choice-changes",
+          title: "纸质手帐和电子手帐，真正差在哪里？",
+          paragraphs: [
+            "两种手帐放进去的内容其实一样：一张照片、一段当时的心情、一个只有自己知道的小细节。差别在于页面存在哪里，以及完成一页要付出什么。纸质手帐是打印出来的照片、纸张、胶水和一本能拿在手里的相册；电子手帐是在屏幕上用文字、照片、贴纸搭出一页，再保存成图片或留在 App 里。",
+            "电子手帐本身也不止一种。电脑排版软件适合追求印刷精度的人，平板手写 App 更接近纸笔的书写感，手机端的照片拼贴则介于两者之间：在[拼拼笔记的电子手帐 App](/zh/digital-scrapbook)里，照片、文字和设备端抠图贴纸都放在仿纸页面上，做完的笔记会收进一叠卡片。本文比较的是纸质手帐和大多数人今晚就能开始的手机照片手帐。",
+            "如果你更想按时间记录每天的照片日记，而不是做装饰性手帐，可以先看[照片日记的工作方式](/zh/photo-journal)，想加入纸张或拼贴细节时再回来。",
+          ],
+        },
+        {
+          id: "cost-space-and-speed",
+          title: "成本、空间和完成速度，实际差多少？",
+          paragraphs: [
+            "纸质手帐的成本不只是一张纸：照片要打印、工具要买齐、成品要收纳，这些都在第一页之前发生。电子手帐把这些材料换成一部手机和一款 App，代价则变成屏幕时间和备份习惯。具体价格取决于你的打印机、纸张和 App，所以下表比较的是长期投入的精力，而不是一笔总账。",
+          ],
+          table: {
+            caption: "纸质手帐与拼拼笔记手机电子手帐的日常投入对比",
+            headers: ["对比项", "纸质手帐", "电子手帐（拼拼笔记）"],
+            rows: [
+              [
+                "照片来源",
+                "每张照片都要先打印才能上页",
+                "直接使用 iPhone 或 iPad 相册里已有的照片",
+              ],
+              [
+                "材料准备",
+                "纸张、胶水、裁刀、相册和收纳箱",
+                "免费下载 App；额外纸张、字体与特殊照片边框属于可选 Pro",
+              ],
+              [
+                "工作空间",
+                "需要一张可以摊开、不用收的桌子",
+                "坐着、通勤或躺着，用随身设备就能做",
+              ],
+              [
+                "改错方式",
+                "重新打印，或把错处盖住",
+                "完成前随时移动、缩放、删除元素",
+              ],
+              [
+                "完成一页的时间",
+                "备齐材料往往比排版更久",
+                "简单一页几分钟就能收尾",
+              ],
+              [
+                "翻找旧页",
+                "翻相册，或靠标签和记忆",
+                "搜索笔记，或在卡片堆里翻看",
+              ],
+              [
+                "复制与备份",
+                "只有一份实物，手机拍照算备份",
+                "可编辑笔记留在设备，Pro 可经私人 iCloud 同步，导出为平铺图片",
+              ],
+              [
+                "分享",
+                "拍下页面，或再打印几份",
+                "把成品导出成图片，发消息或发社交平台",
+              ],
+              [
+                "触感与仪式感",
+                "真实的纸、胶水和不看屏幕的一小时",
+                "屏幕上的仿纸页面，不用囤材料",
+              ],
+            ],
+          },
+        },
+        {
+          id: "where-paper-wins",
+          title: "什么时候纸质手帐更合适？",
+          paragraphs: [
+            "纸质手帐赢在“做”的过程本身就是目的，而不只是结果。以下情况不必勉强换成电子：",
+          ],
+          bullets: [
+            "你想离开通知和屏幕一小时。裁剪、摆放、粘贴比在手机上拖动元素更慢，也更安静。",
+            "这份手帐要送给别人。实体相册可以包装、写赠言、当面递出，导出的图片很难替代。",
+            "你享受和孩子、朋友一起动手。材料摊满一桌，本身就是一起做手帐的一部分。",
+            "你喜欢按固定尺寸反复翻看。实体相册的纸张厚度和翻页节奏，不需要点开任何界面。",
+            "你想把车票、明信片、小票和压花直接收进去。这些实物不必先拍成照片，就能留在页面里。",
+          ],
+        },
+        {
+          id: "where-digital-wins",
+          title: "什么时候电子手帐更合适？",
+          paragraphs: [
+            "当照片已经在手机里，而一页手帐要挤进普通工作日的晚上时，电子手帐更实际。它的优势都很具体：",
+          ],
+          bullets: [
+            "不用等打印。相册里现成的照片，包括一小时前刚拍的那张，都能直接上页。",
+            "没定稿之前，什么都不算错。同一张照片可以试三种排法，不用担心浪费纸张。",
+            "一套版式可以反复用。把顺手的结构留下来，下周的一页几分钟就能完成。",
+            "做完的页面找得回来。可以搜索笔记、翻卡片堆，想看清楚时也能在 iPad 上打开。",
+            "复制、同步、分享都能顺手完成。笔记默认保存在设备本地，可选 Pro 通过你自己的私人 iCloud 同步 iPhone 与 iPad，导出可以把一页保存成图片，方便分享或打印。",
+            "不用带材料出门。没有剪刀、胶水和必须占住的一张桌子。",
+          ],
+          image: "paper",
+          caption:
+            "拼拼笔记的仿纸页面：日期、照片和简短文字都摆在纸面上（部分样式使用 Pro 功能）。",
+        },
+        {
+          id: "ten-minute-decision",
+          title: "只有十分钟决定，该选哪一种？",
+          paragraphs: [
+            "按顺序回答下面五个问题，停在第一个符合你的选项上。目标不是今晚就决定一生的记录方式，而是先选一个能开始的方向。",
+          ],
+          steps: [
+            "先看相册里最近的 20 张照片。如果这些就是你想留下的生活，今晚就做一页电子手帐：素材已经在手里。",
+            "找出最常让你放弃的那一步。如果是打印、买材料、收拾桌子，选电子；如果是屏幕、通知、在玻璃上打字，选纸质。",
+            "想清楚你要的是记录还是实物。会反复翻、想搜索、想分享的，适合电子；想拿在手里、送人或摆在书架上的，适合纸质。",
+            "先各做一页再决定。用一张照片加一句话做一张电子卡片，或用两张打印照片贴一页纸质。哪种更轻松，就重复哪一种。",
+            "如果两种需求都真实存在，就分工，而不是逼自己二选一：电子承担每周的日常记录，纸质留给慢慢做、当礼物或和朋友一起完成的项目。",
+          ],
+        },
+        {
+          id: "hybrid-routine",
+          title: "能长期坚持的混合记录法",
+          paragraphs: [
+            "混合不是做两套完整档案，而是一份快速的日常记录加一份慢慢做的实体项目。下面这套流程能让两边都保持小到可以完成：",
+          ],
+          steps: [
+            "照片照常拍。每周打开一次相册，挑两三张有故事的，而不是最好看的。",
+            "把它们放进拼拼笔记的一页，写一两句大白话。具体怎么摆照片、加贴纸，可以照着[iPhone 电子手帐入门教程](/zh/guides/iphone-digital-scrapbook)做。",
+            "每月挑一页喜欢的成品，导出成图片，打印出来放进纸质相册或做成卡片。打印在 App 之外完成，用自己的打印机或打印店都可以。",
+            "纸质留给真正需要动手的项目：生日页、旅行小册子，或和朋友一起做的那一页。",
+            "不必把每一页在两种格式里各做一遍。电子负责日常记录，纸质只留少数有手感的部分。",
+          ],
+          image: "export",
+          caption:
+            "把做完的一页导出为图片，平铺的成品可以分享或打印，可编辑笔记仍留在 App 内（部分样式使用 Pro 功能）。",
+        },
+      ],
+      faq: [
+        {
+          question: "电子手帐比纸质手帐便宜吗？",
+          answer:
+            "通常能省下每一页的打印和材料开销，但具体要看你的打印机、纸张和使用习惯。拼拼笔记免费下载，包含基础编辑；额外纸张、字体、特殊照片边框、动画和 iCloud 同步属于可选 Pro，具体价格以 App 内和 App Store 显示为准。",
+        },
+        {
+          question: "电子手帐能打印出来放进纸质相册吗？",
+          answer:
+            "可以。拼拼笔记把做完的一页导出为图片并保存到系统相册，你可以用自己的打印机或打印店打印，再放进实体相册。App 本身不提供印书或装订服务。",
+        },
+        {
+          question: "做电子手帐一定要 iPad 或 Apple Pencil 吗？",
+          answer:
+            "不需要。拼拼笔记支持 iPhone 与 iPad，页面靠摆放文字、照片和照片贴纸完成，不依赖手写或绘画工具。如果你主要想做手写、水彩类页面，平板绘画类 App 会更合适。",
+        },
+        {
+          question: "电子手帐能像纸质手帐一样留得久吗？",
+          answer:
+            "取决于备份。笔记默认保存在设备本地，可选 Pro 通过私人 iCloud 在 iPhone 与 iPad 间同步，导出的图片可以放进相册或打印。同步和导出都不能替代整机备份，重要笔记仍需保留设备级备份习惯。",
         },
       ],
     },

@@ -1,3 +1,5 @@
+import { blogSlugs, getBlogPost, type BlogSlug } from "./blog-content";
+
 export const siteConfig = {
   name: "PinyPiny",
   chineseName: "拼拼笔记",
@@ -32,9 +34,18 @@ export const legalLastUpdated = "2026-10-15";
 
 export function pageLastModified(page: string): string {
   if (page === "privacy" || page === "terms") return legalLastUpdated;
+  if (page.startsWith("blog/")) {
+    return getBlogPost("en", page.slice(5) as BlogSlug).updatedAt;
+  }
+  if (page === "blog") {
+    return (
+      blogSlugs
+        .map((slug) => getBlogPost("en", slug).updatedAt)
+        .sort()
+        .at(-1) ?? appFacts.editorialUpdated
+    );
+  }
   if (
-    page === "blog" ||
-    page.startsWith("blog/") ||
     page === "vs" ||
     page.startsWith("vs/") ||
     page === "" ||

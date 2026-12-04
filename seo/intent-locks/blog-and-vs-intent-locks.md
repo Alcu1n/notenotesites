@@ -1,6 +1,6 @@
-# Pre-Write SERP Intent Locks (2026-11-25)
+# Pre-Write SERP Intent Locks (2026-11-25; new blog entry added 2026-12-04)
 
-Every new blog post and comparison route below was intent-locked against live SERP results on 2026-11-25 (`source=websearch`).
+Every new blog post and comparison route below was intent-locked against live SERP results on 2026-11-25 (`source=websearch`). Entry 6 was locked on 2026-12-04.
 
 ## 1. `/blog/digital-scrapbook-layout-ideas` (`/zh/blog/digital-scrapbook-layout-ideas`)
 - **Primary query:** `digital scrapbook layout ideas` / `电子手帐排版技巧`
@@ -43,3 +43,11 @@ Every new blog post and comparison route below was intent-locked against live SE
   6. Mandatory "Where [X] is the better choice" section (`>= 3` concrete bullets)
   7. 3-4 buyer FAQs + contextual CTA
 - **Forbidden elements:** Competitor logos or UI screenshots, outdated pricing without check dates, disparaging tone.
+
+## 6. `/blog/digital-scrapbook-vs-paper-scrapbook` (`/zh/blog/digital-scrapbook-vs-paper-scrapbook`), added 2026-12-04
+- **Primary query:** `digital scrapbook vs paper scrapbook` / `电子手帐和纸质手帐` (variants: `digital vs paper scrapbooking`, `电子手帐 纸质手帐 区别`)
+- **Locked format:** COMPARISON DECISION GUIDE + SIDE-BY-SIDE TABLE (pros and cons for each format, honest "where paper wins" section, hybrid routine, buyer FAQs)
+- **Evidence (`source=websearch`, 2026-12-04):** EN results are comparison and decision posts plus forum/podcast discussions: `artfulsafari.com` frames the choice as six questions, `grannyhobby.com` pairs a pros-and-cons breakdown with an FAQ, `freedigitalscrapbooking.com` runs a side-by-side comparison, and `creativelive.com` argues the digital case; GingerScraps and OScraps forum threads and Scrapbook Your Way podcast episodes add first-hand switching stories. ZH results are Xiaohongshu, Zhihu, and ifanr posts comparing cost, portability, handwriting ritual, and "两个都要" hybrid habits. Intent is decision help, not an app listicle.
+- **Required elements:** Direct answer lead (paper wins on touch, focus, and keepsake; digital wins on photos, edits, search, and backups), honest effort table (no invented prices), explicit "where paper wins" and "where digital wins" sections, ten-minute decision steps, hybrid routine that prevents two full archives, 4 FAQs, upper-40% contextual links to `/digital-scrapbook` and `/photo-journal`, links to `/guides/iphone-digital-scrapbook` and `/blog/digital-scrapbook-layout-ideas`, real PinyPiny figures with Pro styling disclosed.
+- **Forbidden elements:** Fabricated prices or supply totals, print/PDF/book-binding claims for the app, template-download claims, Apple Pencil or handwriting claims for PinyPiny, disparaging paper crafters, "best format" guarantees, em dashes.
+- **SERP features to target:** Featured snippet answer for "is paper or digital scrapbooking better" plus People Also Ask (cost, printing, longevity, equipment needed).

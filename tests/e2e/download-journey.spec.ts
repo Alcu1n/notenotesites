@@ -14,6 +14,7 @@ const slugs = [
   "blog/private-offline-photo-journal-iphone",
   "blog/everyday-photo-journal-prompts",
   "blog/scrapbook-vs-photo-journal-vs-notes-app",
+  "blog/digital-scrapbook-vs-paper-scrapbook",
   "vs",
   "vs/apple-journal",
   "vs/day-one",
@@ -24,7 +25,7 @@ const slugs = [
   "terms",
 ];
 
-test("all 42 pages are complete, canonical and reciprocally localized", async ({
+test("all 44 pages are complete, canonical and reciprocally localized", async ({
   page,
   request,
 }) => {
@@ -66,7 +67,7 @@ test("all 42 pages are complete, canonical and reciprocally localized", async ({
   }
   const sitemap = await request.get("/sitemap.xml");
   expect(sitemap.status()).toBe(200);
-  expect((await sitemap.text()).match(/<loc>/g)?.length).toBe(42);
+  expect((await sitemap.text()).match(/<loc>/g)?.length).toBe(44);
   expect((await request.get("/robots.txt")).status()).toBe(200);
   expect((await request.get("/llms.txt")).status()).toBe(200);
   expect((await request.get("/pricing.md")).status()).toBe(200);

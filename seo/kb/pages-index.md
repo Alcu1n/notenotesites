@@ -1,6 +1,6 @@
-# Proof KB Pages Index (2026-11-25)
+# Proof KB Pages Index (updated 2026-12-04)
 
-Complete inventory of all 21 bilingual route pairs (42 prerendered pages), primary search intent, and grounded proof references.
+Complete inventory of all 22 bilingual route pairs (44 prerendered pages), primary search intent, and grounded proof references.
 
 | Route Pair (EN / ZH) | Content Type | Primary Keyword (EN / ZH) | Proof / Source Refs |
 |---|---|---|---|
@@ -17,6 +17,7 @@ Complete inventory of all 21 bilingual route pairs (42 prerendered pages), prima
 | `/blog/private-offline-photo-journal-iphone` · `/zh/blog/private-offline-photo-journal-iphone` | Blog Post | `private offline photo journal iphone` / `离线私密照片日记 iPhone` | `brand-ssot`, `proof-wf-local-first-export`, `proof-wf-sticker-cutouts` |
 | `/blog/everyday-photo-journal-prompts` · `/zh/blog/everyday-photo-journal-prompts` | Blog Post | `everyday photo journal prompts` / `照片日记写什么灵感` | `brand-ssot`, `proof-wf-same-photo-layouts` |
 | `/blog/scrapbook-vs-photo-journal-vs-notes-app` · `/zh/blog/scrapbook-vs-photo-journal-vs-notes-app` | Blog Post | `digital scrapbook vs photo journal vs apple notes` / `电子手帐照片日记备忘录区别` | `brand-ssot`, `seo/competitors/apple-journal.md` |
+| `/blog/digital-scrapbook-vs-paper-scrapbook` · `/zh/blog/digital-scrapbook-vs-paper-scrapbook` | Blog Post | `digital scrapbook vs paper scrapbook` / `电子手帐和纸质手帐怎么选` | `brand-ssot`, `proof-wf-same-photo-layouts`, `proof-wf-local-first-export` |
 | `/vs` · `/zh/vs` | Comparison Hub | `compare iphone journal apps` / `iPhone 手帐 App 对比` | `seo/competitors/*.md` |
 | `/vs/apple-journal` · `/zh/vs/apple-journal` | BOFU Comparison | `PinyPiny vs Apple Journal` / `拼拼笔记 vs 苹果手记` | `brand-ssot`, `seo/competitors/apple-journal.md` |
 | `/vs/day-one` · `/zh/vs/day-one` | BOFU Comparison | `PinyPiny vs Day One` / `拼拼笔记 vs Day One` | `brand-ssot`, `seo/competitors/day-one.md` |

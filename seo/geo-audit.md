@@ -25,7 +25,7 @@ Tested against `next build && next start` stripping `<script>`, comments, and `<
 | `PerplexityBot` | `/` | `200` | `$0`, `Pro`, `Lifetime`, `iCloud` |
 | `Claude-SearchBot` | `/` | `200` | `$0`, `Pro`, `Lifetime`, `iCloud` |
 | Any client/agent | `/pricing.md` | `200` (`text/markdown`) | Plans, Free vs Pro breakdown, offline boundaries, explicit non-capabilities |
-| Any client/agent | `/llms.txt` | `200` (`text/plain`) | Dynamic 42-page bilingual directory + explicit "What PinyPiny does NOT do" |
+| Any client/agent | `/llms.txt` | `200` (`text/plain`) | Dynamic 44-page bilingual directory + explicit "What PinyPiny does NOT do" |
 
 ## 3. Inaccurate AI Claim Detected & Fixed at Source
 
@@ -43,6 +43,7 @@ Tested against `next build && next start` stripping `<script>`, comments, and `<
 | Local-first privacy & offline | `/blog/private-offline-photo-journal-iphone`, `/privacy`, `/support` | 3-model storage table, offline vs online boundaries, privacy export checklist |
 | Blank-page prompts & daily habits | `/blog/everyday-photo-journal-prompts`, `/photo-journal`, `/guides/travel-journal-ideas` | 25 categorized prompts, 3-minute nightly routine |
 | Category & competitor selection | `/blog/scrapbook-vs-photo-journal-vs-notes-app`, `/vs`, `/vs/apple-journal`, `/vs/day-one`, `/vs/zinnia` | 4-tool decision matrix, verified 2026-11-25 switching-trigger tables, honest "Where [X] wins" blocks |
+| Format choice (paper vs digital) | `/blog/digital-scrapbook-vs-paper-scrapbook`, `/digital-scrapbook`, `/guides/iphone-digital-scrapbook` | Direct "which fits you" lead, 9-row effort matrix, honest paper-wins and digital-wins lists, ten-minute decision steps, hybrid routine, 4 FAQs |
 
 ## 5. Third-Party Entity Consensus Next Actions (Founder)
 
